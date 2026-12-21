@@ -43,3 +43,7 @@ repo นี้เก็บเฉพาะไฟล์สำหรับติด
 
 - ดูไฟล์ `report-app.log` ข้างโปรแกรม (Windows) หรือใน `~/Library/Application Support/sch-accounting` (Mac)
 - เปิดหน้าเว็บแล้วขึ้นฐานข้อมูลไม่พร้อมใช้งาน: ตรวจว่าเครื่องเข้าถึงเซิร์ฟเวอร์ฐานข้อมูลได้ และ `config.json` ถูกต้อง
+
+## สำหรับผู้ดูแลระบบ
+
+วิธีปล่อยเวอร์ชันใหม่ (build, เซ็น `update.json`, อัปโหลด) และเรื่องคีย์เซ็น release ดูที่ [README ของ repo หลัก](https://github.com/ittchie/sch-accounting#ปล่อยเวอร์ชันใหม่)
